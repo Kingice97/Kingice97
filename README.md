@@ -76,11 +76,7 @@ Currently Product Development Manager at **STAX Nigeria** (full-time, remote), p
 
 <img src="https://streak-stats.demolab.com?user=Kingice97&hide_border=true&background=F7F3EC&ring=1E4D3B&fire=1E4D3B&currStreakLabel=1E4D3B&sideLabels=16130E&dates=555555" alt="GitHub streak" height="170" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kingice97/Kingice97/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kingice97/Kingice97/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Kingice97/Kingice97/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+<img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Kingice97/Kingice97/output/snake.svg" width="100%" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kingice97&bg_color=F7F3EC&color=16130E&line=1E4D3B&point=1E4D3B&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
 
