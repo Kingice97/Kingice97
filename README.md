@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1E4D3B&height=220&section=header&text=Olubiyi%20Isaac%20Anu&fontSize=52&fontColor=F7F3EC&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Product%20Development%20Manager&descAlignY=58&descSize=20" alt="Olubiyi Isaac Anu" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=1E4D3B&center=true&vCenter=true&width=760&lines=Full-Stack+Software+Engineer;Product+Development+Manager;I+build+new+products;I+make+existing+products+better;React+%7C+Next.js+%7C+Node+%7C+Flutter" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=1E4D3B&center=true&vCenter=true&width=760&lines=Full-Stack+Software+Engineer;Product+Development+Manager;I+build+new+products;I+make+existing+products+better;Storefronts+%7C+Dashboards+%7C+AI+assistants;React+%7C+Next.js+%7C+Node+%7C+Flutter" alt="Typing animation" />
 
 <p>
   <a href="https://olubiyi-isaac.vercel.app"><img src="https://img.shields.io/badge/Portfolio-olubiyi--isaac.vercel.app-1E4D3B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -36,9 +36,21 @@ Currently Product Development Manager at **STAX Nigeria** (full-time, remote), p
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **KingIce StoreOS** | Self-built multi-store management platform. Inventory, POS sales, expenses, debtors, analytics, and role-based access. Live demo with demo data. | [Live demo](https://kingice-storeos.vercel.app) · [Code](https://github.com/Kingice97/kingice-storeos) |
+| **KingIce StoreOS** | Self-built multi-store retail platform with online storefront and KingIce AI. Sell, Stock, Money, and Grow in one system. Live demo with demo data, not in use by a live business. | [Live demo](https://kingice-storeos.vercel.app) · [Case study](https://olubiyi-isaac.vercel.app/storeos-case-study) · [Code](https://github.com/Kingice97/kingice-storeos) |
 | **Chefteen and StoreBook** | Product and technical planning at STAX Nigeria, mobile app UI against Figma, backend integration, and production hosting architecture. In development. | Current role |
 | **King Ice Quiz** | EdTech SaaS originally built at SQI College of ICT, where learners used it. Now being rebuilt for educators, learners, and institutions. Public access paused, repository private. | Redevelopment in progress |
+
+### KingIce StoreOS in detail
+
+A self-built live demo that shows end-to-end product engineering, from database and API to POS, storefront, and AI assistant. Demo data only, not in use by a live business.
+
+- **Sell:** POS with split and credit payments, held carts, receipts, returns, discount rules, online storefront and online orders
+- **Stock:** inventory, categories, barcode lookup, low stock and expiry alerts, batch expiry, stock movements, suppliers and purchase orders
+- **Money:** payments ledger, debtors, expenses with approval, daily closing, customer statements, reports centre, analytics and insight pages
+- **Grow:** product reviews, newsletter tools, scheduled reports, custom roles, audit log, advanced settings, signup onboarding
+- **KingIce AI:** in-app assistant that answers from store records, for example sales, low stock, reorder, debtors, profit, and slow-moving products, with related questions and action buttons. It is grounded in store data, not a general chatbot.
+
+[Open the live demo](https://kingice-storeos.vercel.app) · [Read the case study](https://olubiyi-isaac.vercel.app/storeos-case-study) · [View the code](https://github.com/Kingice97/kingice-storeos)
 
 ---
 
