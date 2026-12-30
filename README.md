@@ -47,7 +47,7 @@ A self-built live demo that shows end-to-end product engineering, from database 
 - **Sell:** POS with camera, USB and Bluetooth barcode scanning, split and credit payments, held carts, 58 mm and 80 mm thermal receipts with signed QR links, returns, discount rules, online storefront and online orders
 - **Stock:** inventory, categories, generated barcodes, printable shelf labels, low stock and expiry alerts, batch expiry, stock movements, suppliers and purchase orders
 - **Money:** payments ledger, debtors, expenses with approval, daily closing, customer statements, reports centre, analytics and insight pages
-- **Grow:** product reviews, newsletter tools, scheduled reports, custom roles, audit log, advanced settings, signup onboarding
+- **Grow:** product reviews, newsletter tools, scheduled reports, custom roles assigned to staff and enforced on the server with deny-by-default permissions, audit log, advanced settings, signup onboarding
 - **Support and control:** in-app support with email and device notifications, notification preferences, one-click unsubscribe for optional email, full data export, and account deletion with a grace period
 - **Responsive:** mobile checked landing, dashboard, and storefront layouts with no horizontal overflow
 - **KingIce AI:** in-app assistant that answers from store records, for example sales, low stock, reorder, debtors, profit, and slow-moving products, with related questions and action buttons. It is grounded in store data, not a general chatbot.
