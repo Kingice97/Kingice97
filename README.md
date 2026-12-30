@@ -44,8 +44,8 @@ Currently Product Development Manager at **STAX Nigeria** (full-time, remote), p
 
 A self-built live demo that shows end-to-end product engineering, from database and API to POS, storefront, and AI assistant. Demo data only, not in use by a live business.
 
-- **Sell:** POS with split and credit payments, held carts, receipts, returns, discount rules, online storefront and online orders
-- **Stock:** inventory, categories, barcode lookup, low stock and expiry alerts, batch expiry, stock movements, suppliers and purchase orders
+- **Sell:** POS with camera, USB and Bluetooth barcode scanning, split and credit payments, held carts, 58 mm and 80 mm thermal receipts with signed QR links, returns, discount rules, online storefront and online orders
+- **Stock:** inventory, categories, generated barcodes, printable shelf labels, low stock and expiry alerts, batch expiry, stock movements, suppliers and purchase orders
 - **Money:** payments ledger, debtors, expenses with approval, daily closing, customer statements, reports centre, analytics and insight pages
 - **Grow:** product reviews, newsletter tools, scheduled reports, custom roles, audit log, advanced settings, signup onboarding
 - **Support and control:** in-app support with email and device notifications, notification preferences, one-click unsubscribe for optional email, full data export, and account deletion with a grace period
