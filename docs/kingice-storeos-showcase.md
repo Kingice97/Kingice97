@@ -9,7 +9,7 @@ KingIce StoreOS is a retail management system for shops worldwide: point of sale
 - Portfolio: https://olubiyi-isaac.vercel.app
 - WhatsApp: https://wa.me/2348145659286
 
-Honest note: this is a self-built live demo with sample data and an honest 14 day trial signup. It is not used by a live business yet, and no users, stores, or revenue are claimed. The source code is private while the product moves toward a SaaS launch. This page is the public showcase.
+Honest note: this is a self-built live demo with sample data and an honest 14 day trial signup. It is not used by a live business yet, and no users, stores, or revenue are claimed. The source code is being moved private while the product moves toward a SaaS launch. This page is the public showcase.
 
 ## What it does
 
