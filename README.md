@@ -36,7 +36,7 @@ Currently Product Development Manager at **STAX Nigeria** (full-time, remote), p
 
 | Project | What it is | Links |
 | --- | --- | --- |
-| **KingIce StoreOS** | Self-built multi-store retail platform with online storefront and KingIce AI. Sell, Stock, Money, and Grow in one system. Live demo with demo data, not in use by a live business. | [Live demo](https://kingice-storeos.vercel.app) · [Case study](https://olubiyi-isaac.vercel.app/storeos-case-study) · [Code](https://github.com/Kingice97/kingice-storeos) |
+| **KingIce StoreOS** | Self-built multi-store retail platform with online storefront and KingIce AI. Sell, Stock, Money, and Grow in one system. Live demo with demo data, not in use by a live business. | [Live demo](https://kingice-storeos.vercel.app) · [Case study](https://olubiyi-isaac.vercel.app/storeos-case-study) · [Showcase](https://github.com/Kingice97/Kingice97/blob/main/docs/kingice-storeos-showcase.md) |
 | **Chefteen and StoreBook** | Product and technical planning at STAX Nigeria, mobile app UI against Figma, backend integration, and production hosting architecture. In development. | Current role |
 | **King Ice Quiz** | EdTech SaaS originally built at SQI College of ICT, where learners used it. Now being rebuilt for educators, learners, and institutions. Public access paused, repository private. | Redevelopment in progress |
 
