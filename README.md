@@ -52,7 +52,7 @@ A self-built live demo that shows end-to-end product engineering, from database 
 - **Responsive:** mobile checked landing, dashboard, and storefront layouts with no horizontal overflow
 - **KingIce AI:** in-app assistant that answers from store records, for example sales, low stock, reorder, debtors, profit, and slow-moving products, with related questions and action buttons. It is grounded in store data, not a general chatbot.
 
-[Open the live demo](https://kingice-storeos.vercel.app) · [Read the case study](https://olubiyi-isaac.vercel.app/storeos-case-study) · [View the code](https://github.com/Kingice97/kingice-storeos)
+[Open the live demo](https://kingice-storeos.vercel.app) · [Read the case study](https://olubiyi-isaac.vercel.app/storeos-case-study) · [View the showcase](https://github.com/Kingice97/Kingice97/blob/main/docs/kingice-storeos-showcase.md)
 
 ---
 
