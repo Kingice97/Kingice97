@@ -23,19 +23,19 @@ Honest note: this is a self-built live demo with sample data and an honest 14 da
 
 ## Screens
 
-Sample data shown. Your own store runs in your chosen currency.
+Fresh screens from the current build. Sample data shown, so amounts use the sample store currency. Your own store runs in the country, region, and currency you choose at signup.
 
-![Dashboard](https://kingice-storeos.vercel.app/screenshots/dashboard.png)
+![Dashboard](https://kingice-storeos.vercel.app/screenshots/dashboard-1600.svg?v=screens20261231)
 
-![Point of sale](https://kingice-storeos.vercel.app/screenshots/pos.png)
+![Point of sale with barcode scanning](https://kingice-storeos.vercel.app/screenshots/pos-1600.svg?v=screens20261231)
 
-![Inventory](https://kingice-storeos.vercel.app/screenshots/inventory.png)
+![Inventory](https://kingice-storeos.vercel.app/screenshots/inventory-1600.svg?v=screens20261231)
 
-![Analytics](https://kingice-storeos.vercel.app/screenshots/analytics.png)
+![Analytics](https://kingice-storeos.vercel.app/screenshots/analytics-1600.svg?v=screens20261231)
 
-![Online storefront](https://kingice-storeos.vercel.app/screenshots/storefront.png)
+![Online storefront](https://kingice-storeos.vercel.app/screenshots/storefront-1600.svg?v=screens20261231)
 
-![KingIce AI](https://kingice-storeos.vercel.app/screenshots/kingice-ai.png)
+![KingIce AI answering from store records](https://kingice-storeos.vercel.app/screenshots/kingice-ai-1600.svg?v=screens20261231)
 
 ## Built with
 

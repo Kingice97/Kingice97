@@ -49,6 +49,7 @@ A self-built live demo that shows end-to-end product engineering, from database 
 - **Money:** payments ledger, debtors, expenses with approval, daily closing, customer statements, reports centre, analytics and insight pages
 - **Grow:** product reviews, newsletter tools, scheduled reports, custom roles assigned to staff and enforced on the server with deny-by-default permissions, audit log, advanced settings, signup onboarding
 - **Support and control:** in-app support with email and device notifications, notification preferences, one-click unsubscribe for optional email, full data export, and account deletion with a grace period
+- **International setup:** country, state or region, currency, and timezone chosen at signup carry through dashboard, POS, receipts, reports, and storefront, with email verification before store creation. Source code is private; the public showcase and live demo are available.
 - **Responsive:** mobile checked landing, dashboard, and storefront layouts with no horizontal overflow
 - **KingIce AI:** in-app assistant that answers from store records, for example sales, low stock, reorder, debtors, profit, and slow-moving products, with related questions and action buttons. It is grounded in store data, not a general chatbot.
 
